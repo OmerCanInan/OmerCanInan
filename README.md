@@ -74,6 +74,7 @@ Yapay zeka, gündemimde önemli bir yer tutuyor. Dil modellerini projelerime ent
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-OmerCanInan-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/OmerCanInan)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%C3%96mer_Can_%C4%B0nan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/%C3%B6mer-can-inan-051715242/)
 
 </div>
 
