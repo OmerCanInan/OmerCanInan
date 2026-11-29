@@ -2,7 +2,7 @@
 
 # 👋 Merhaba, Ben Ömer Can İnan!
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=440&lines=Software+Engineering+Student;Always+Learning+New+Things!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=440&lines=Software+Engineering+Student;Aspiring+Backend+Developer;Game+Dev+%26+AI+Enthusiast" alt="Typing SVG" />
 
 </div>
 
@@ -10,11 +10,13 @@
 
 ## 🚀 Hakkımda
 
-Yazılım geliştirmeye tutkuyla bağlı bir geliştiriciyim. Hem web teknolojileri hem de oyun geliştirme alanında projeler üretiyorum. Yeni teknolojiler öğrenmekten ve özgün ürünler ortaya çıkarmaktan keyif alıyorum.
+Atatürk Üniversitesi'nde Yazılım Mühendisliği okuyorum. Kariyerimi **backend geliştirme** üzerine kuruyorum; API tasarımı, veritabanları ve sistem mimarisi üzerine çalışıyorum.
 
-- 🎮 **Godot Engine** ve **Unity Engine** ile oyun geliştiriyorum
-- 🌐 **JavaScript** ile web uygulamaları üretiyorum
-- 🌱 Her gün bir şeyler öğrenmeye devam ediyorum
+Yapay zeka, gündemimde önemli bir yer tutuyor. Dil modellerini projelerime entegre ediyor, AI destekli uygulamalar geliştiriyor ve bu alandaki gelişmeleri yakından takip ediyorum. Oyun geliştirme ise hobim olmanın ötesinde bir tutku; ekip arkadaşlarımla birlikte hem mobil hem de PC için oyun projeleri üretiyorum.
+
+- ⚙️ Backend: API tasarımı, veritabanı ve sistem mimarisi üzerine çalışıyorum
+- 🤖 Yapay Zeka: LLM entegrasyonu ve AI destekli uygulamalar geliştiriyorum
+- 🎮 Oyun Geliştirme: Ekip olarak mobil ve PC oyun projeleri üretiyorum
 - 📍 Türkiye
 
 ---
