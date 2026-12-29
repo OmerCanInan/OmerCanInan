@@ -46,8 +46,8 @@ Yapay zeka, gündemimde önemli bir yer tutuyor. Dil modellerini projelerime ent
 ## 📅 Katıldığım Etkinlikler
 >KUDAKAF'26 </br>
 >Developers Club Hackathon 11.05.2026 </br>
->DevelopersClub '27 29.12.2026 </br>
 >Kamuda Dijital Dönüşüm ve Yapay Zeka Hackathon 17.05.2026 </br>
+>DevelopersClub Hackathon'27 29.12.2026 </br>
 
 ## 🧑🏻‍🏫 Aldığım Eğitimler
 > Yapay Zeka & Dijital Dönüşüm @Atauni </br>
